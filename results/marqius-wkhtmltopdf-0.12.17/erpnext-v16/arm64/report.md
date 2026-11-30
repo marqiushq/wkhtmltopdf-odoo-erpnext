@@ -1,10 +1,10 @@
-### ERPNext v16 (ERPNext 16.60.0 with Frappe 16.60.2), arm64
+### ERPNext v16 (ERPNext 16.61.0 with Frappe 16.61.0), arm64
 
-Image `frappe/erpnext@sha256:a64a155445a39b29cc47071f01bc484d489108785178f5691a55c13e9dd98c83`. Run: https://github.com/marqiushq/wkhtmltopdf-odoo-erpnext/actions/runs/45405829029.
+Image `frappe/erpnext@sha256:87ae65736dc177f4074f524bd6efbf7422562455120a374b5ce623cf2bb07b91`. Run: https://github.com/marqiushq/wkhtmltopdf-odoo-erpnext/actions/runs/46375908205.
 
 | Program | System | Printed | compare against wkhtmltopdf 0.12.6 | Through the Print route | Keeps up |
 |---|---|---|---|---|---|
-| wkhtmltopdf 0.12.6.1-3 | ERPNext's image (Debian 13) | 8 of 8 | reference | 11.4 s | reference |
+| wkhtmltopdf 0.12.6.1-3 | ERPNext's image (Debian 13) | 8 of 8 | reference | 11.27 s | reference |
 | marqius-wkhtmltopdf 0.12.17 | ERPNext's image (Debian 13) | 8 of 8 | REVIEW: nothing blocking; 1 document to look at | 4.97 s (2.3× the reference) | yes |
 
 **What compare found, document by document:**

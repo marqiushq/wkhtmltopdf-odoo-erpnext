@@ -1,11 +1,11 @@
 {
  "app": "erpnext",
  "series": "v16",
- "release": "ERPNext 16.60.0 with Frappe 16.60.2",
- "image": "frappe/erpnext@sha256:a64a155445a39b29cc47071f01bc484d489108785178f5691a55c13e9dd98c83",
+ "release": "ERPNext 16.61.0 with Frappe 16.61.0",
+ "image": "frappe/erpnext@sha256:87ae65736dc177f4074f524bd6efbf7422562455120a374b5ce623cf2bb07b91",
  "arch": "x86-64",
- "started": "2026-11-24T13:40:58Z",
- "ended": "2026-11-24T13:43:51Z",
+ "started": "2026-11-30T07:44:19Z",
+ "ended": "2026-11-30T07:46:44Z",
  "reference": "trixie-wkhtmltopdf",
  "programs": {
   "wkhtmltopdf": {
@@ -87,8 +87,8 @@
  ],
  "setup_notes": [
   {
-   "frappe": "16.60.2",
-   "erpnext": "16.60.0",
+   "frappe": "16.61.0",
+   "erpnext": "16.61.0",
    "pdf_generator": "wkhtmltopdf",
    "letter_head": "WKT Letter Head"
   }
@@ -107,12 +107,12 @@
    "cases": 8,
    "printed": 8,
    "route_seconds": {
-    "total": 10.74,
-    "median": 0.93,
+    "total": 10.65,
+    "median": 0.92,
     "count": 8
    },
    "program_seconds": {
-    "total": 7.82,
+    "total": 7.79,
     "median": 0.758,
     "count": 8
    },
@@ -123,12 +123,12 @@
     "sales-invoice-1-page": {
      "printed": true,
      "status": 200,
-     "seconds": 2.55,
+     "seconds": 2.47,
      "pages": 1,
      "error": null,
      "error_name": null,
      "calls": 1,
-     "program_seconds": 1.035,
+     "program_seconds": 1.03,
      "exit_statuses": [
       0
      ]
@@ -136,12 +136,12 @@
     "sales-invoice-long": {
      "printed": true,
      "status": 200,
-     "seconds": 1.32,
+     "seconds": 1.37,
      "pages": 4,
      "error": null,
      "error_name": null,
      "calls": 1,
-     "program_seconds": 0.838,
+     "program_seconds": 0.832,
      "exit_statuses": [
       0
      ]
@@ -149,12 +149,12 @@
     "sales-invoices-3-at-once": {
      "printed": true,
      "status": 200,
-     "seconds": 2.41,
+     "seconds": 2.39,
      "pages": 3,
      "error": null,
      "error_name": null,
      "calls": 3,
-     "program_seconds": 2.174,
+     "program_seconds": 2.166,
      "exit_statuses": [
       0
      ]
@@ -162,12 +162,12 @@
     "quotation": {
      "printed": true,
      "status": 200,
-     "seconds": 0.88,
+     "seconds": 0.87,
      "pages": 2,
      "error": null,
      "error_name": null,
      "calls": 1,
-     "program_seconds": 0.751,
+     "program_seconds": 0.748,
      "exit_statuses": [
       0
      ]
@@ -175,12 +175,12 @@
     "sales-order": {
      "printed": true,
      "status": 200,
-     "seconds": 0.94,
+     "seconds": 0.93,
      "pages": 2,
      "error": null,
      "error_name": null,
      "calls": 1,
-     "program_seconds": 0.753,
+     "program_seconds": 0.752,
      "exit_statuses": [
       0
      ]
@@ -193,7 +193,7 @@
      "error": null,
      "error_name": null,
      "calls": 1,
-     "program_seconds": 0.751,
+     "program_seconds": 0.75,
      "exit_statuses": [
       0
      ]
@@ -201,12 +201,12 @@
     "purchase-order": {
      "printed": true,
      "status": 200,
-     "seconds": 0.92,
+     "seconds": 0.91,
      "pages": 2,
      "error": null,
      "error_name": null,
      "calls": 1,
-     "program_seconds": 0.753,
+     "program_seconds": 0.749,
      "exit_statuses": [
       0
      ]
@@ -214,12 +214,12 @@
     "sales-invoice-missing-image": {
      "printed": true,
      "status": 200,
-     "seconds": 0.86,
+     "seconds": 0.85,
      "pages": 1,
      "error": null,
      "error_name": null,
      "calls": 1,
-     "program_seconds": 0.762,
+     "program_seconds": 0.765,
      "exit_statuses": [
       0
      ]
@@ -239,13 +239,13 @@
    "cases": 8,
    "printed": 8,
    "route_seconds": {
-    "total": 3.86,
-    "median": 0.315,
+    "total": 4.09,
+    "median": 0.28,
     "count": 8
    },
    "program_seconds": {
-    "total": 1.36,
-    "median": 0.128,
+    "total": 1.25,
+    "median": 0.126,
     "count": 8
    },
    "exit_statuses": {
@@ -260,7 +260,7 @@
      "error": null,
      "error_name": null,
      "calls": 1,
-     "program_seconds": 0.115,
+     "program_seconds": 0.114,
      "exit_statuses": [
       0
      ]
@@ -268,12 +268,12 @@
     "sales-invoice-long": {
      "printed": true,
      "status": 200,
-     "seconds": 0.32,
+     "seconds": 0.7,
      "pages": 4,
      "error": null,
      "error_name": null,
      "calls": 1,
-     "program_seconds": 0.168,
+     "program_seconds": 0.167,
      "exit_statuses": [
       0
      ]
@@ -281,12 +281,12 @@
     "sales-invoices-3-at-once": {
      "printed": true,
      "status": 200,
-     "seconds": 0.55,
+     "seconds": 0.54,
      "pages": 3,
      "error": null,
      "error_name": null,
      "calls": 3,
-     "program_seconds": 0.323,
+     "program_seconds": 0.32,
      "exit_statuses": [
       0
      ]
@@ -299,7 +299,7 @@
      "error": null,
      "error_name": null,
      "calls": 1,
-     "program_seconds": 0.128,
+     "program_seconds": 0.125,
      "exit_statuses": [
       0
      ]
@@ -307,12 +307,12 @@
     "sales-order": {
      "printed": true,
      "status": 200,
-     "seconds": 0.31,
+     "seconds": 0.29,
      "pages": 2,
      "error": null,
      "error_name": null,
      "calls": 1,
-     "program_seconds": 0.128,
+     "program_seconds": 0.125,
      "exit_statuses": [
       0
      ]
@@ -325,7 +325,7 @@
      "error": null,
      "error_name": null,
      "calls": 1,
-     "program_seconds": 0.125,
+     "program_seconds": 0.126,
      "exit_statuses": [
       0
      ]
@@ -333,12 +333,12 @@
     "purchase-order": {
      "printed": true,
      "status": 200,
-     "seconds": 0.29,
+     "seconds": 0.27,
      "pages": 2,
      "error": null,
      "error_name": null,
      "calls": 1,
-     "program_seconds": 0.126,
+     "program_seconds": 0.124,
      "exit_statuses": [
       0
      ]
@@ -346,12 +346,12 @@
     "sales-invoice-missing-image": {
      "printed": true,
      "status": 200,
-     "seconds": 0.33,
+     "seconds": 0.23,
      "pages": 1,
      "error": null,
      "error_name": null,
      "calls": 1,
-     "program_seconds": 0.244,
+     "program_seconds": 0.144,
      "exit_statuses": [
       0
      ]
@@ -495,5 +495,5 @@
    }
   }
  },
- "run_url": "https://github.com/marqiushq/wkhtmltopdf-odoo-erpnext/actions/runs/45405829029"
+ "run_url": "https://github.com/marqiushq/wkhtmltopdf-odoo-erpnext/actions/runs/46375908205"
 }

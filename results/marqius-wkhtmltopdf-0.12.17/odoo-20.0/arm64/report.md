@@ -1,12 +1,12 @@
-### Odoo 20.0 (20.0.20261112), arm64
+### Odoo 20.0 (20.0.20261123), arm64
 
-Image `odoo@sha256:c7352c766b245b3c0e5c7b7a57e7660dde3265872be9566870d44bdb974f44cf`. Run: https://github.com/marqiushq/wkhtmltopdf-odoo-erpnext/actions/runs/45405829029.
+Image `odoo@sha256:6709a38456a588273462c83400a0b6dbe09038deefc05846a8d3d25231dbb82e`. Run: https://github.com/marqiushq/wkhtmltopdf-odoo-erpnext/actions/runs/46375908205.
 
 | Program | System | Printed | compare against wkhtmltopdf 0.12.6 | Through the Print route | Keeps up |
 |---|---|---|---|---|---|
-| wkhtmltopdf 0.12.6.1-3 | Odoo's image (Ubuntu 24.04) | 13 of 13 | reference | 54.1 s | reference |
-| marqius-wkhtmltopdf 0.12.17 | Odoo's image (Ubuntu 24.04) | 13 of 13 | REVIEW: nothing blocking; 3 documents to look at | 5.31 s (10.2× the reference) | yes |
-| marqius-wkhtmltopdf 0.12.17 | Debian 13 | 13 of 13 | REVIEW: nothing blocking; 3 documents to look at | 5.28 s (10.2× the reference) | yes |
+| wkhtmltopdf 0.12.6.1-3 | Odoo's image (Ubuntu 24.04) | 13 of 13 | reference | 51.1 s | reference |
+| marqius-wkhtmltopdf 0.12.17 | Odoo's image (Ubuntu 24.04) | 13 of 13 | REVIEW: nothing blocking; 3 documents to look at | 5.34 s (9.6× the reference) | yes |
+| marqius-wkhtmltopdf 0.12.17 | Debian 13 | 13 of 13 | REVIEW: nothing blocking; 3 documents to look at | 5.39 s (9.5× the reference) | yes |
 
 **What compare found, document by document:**
 
