@@ -1,0 +1,499 @@
+{
+ "app": "erpnext",
+ "series": "v16",
+ "release": "ERPNext 16.61.0 with Frappe 16.62.0",
+ "image": "frappe/erpnext@sha256:5d7c63b8706465087245f4497f56095672983d0f5d0d0b33737c07d3005d4969",
+ "arch": "x86-64",
+ "started": "2026-12-02T04:08:54Z",
+ "ended": "2026-12-02T04:11:15Z",
+ "reference": "trixie-wkhtmltopdf",
+ "programs": {
+  "wkhtmltopdf": {
+   "version": "0.12.6.1-3",
+   "file": "wkhtmltox_0.12.6.1-3.jammy_amd64.deb",
+   "sha256": "4f723b2691ad8638a9df960e0421d346d7315083e3583a334f33362280ddba15",
+   "url": "https://github.com/wkhtmltopdf/packaging/releases/download/0.12.6.1-3/wkhtmltox_0.12.6.1-3.jammy_amd64.deb",
+   "checked": "programs.json",
+   "attestation": "none published (2023, before attestations)"
+  },
+  "marqius": {
+   "version": "0.12.19",
+   "file": "marqius-wkhtmltopdf-linux-x86_64",
+   "sha256": "547572fd35568a62f62475451919f648e220e5bdc2fcebfbae94c62126ff11c7",
+   "url": "https://marqius.com/download/marqius-wkhtmltopdf/0.12.19/marqius-wkhtmltopdf-linux-x86_64",
+   "checked": "https://marqius.com/download/marqius-wkhtmltopdf/0.12.19/marqius-wkhtmltopdf-linux-x86_64.sha256",
+   "attestation": "verified: signed by https://github.com/marqiushq/marqius-wkhtmltopdf/.github/workflows/release.yml@refs/heads/main, https://github.com/marqiushq/marqius-wkhtmltopdf/actions/runs/46805665565/attempts/1"
+  }
+ },
+ "cases": [
+  {
+   "name": "sales-invoice-1-page",
+   "report": "Sales Invoice",
+   "names": [
+    "WKT-SINV-1"
+   ]
+  },
+  {
+   "name": "sales-invoice-long",
+   "report": "Sales Invoice",
+   "names": [
+    "WKT-SINV-2"
+   ]
+  },
+  {
+   "name": "sales-invoices-3-at-once",
+   "report": "Sales Invoice",
+   "names": [
+    "WKT-SINV-1",
+    "WKT-SINV-3",
+    "WKT-SINV-4"
+   ]
+  },
+  {
+   "name": "quotation",
+   "report": "Quotation",
+   "names": [
+    "WKT-QTN-1"
+   ]
+  },
+  {
+   "name": "sales-order",
+   "report": "Sales Order",
+   "names": [
+    "WKT-SO-1"
+   ]
+  },
+  {
+   "name": "delivery-note",
+   "report": "Delivery Note",
+   "names": [
+    "WKT-DN-1"
+   ]
+  },
+  {
+   "name": "purchase-order",
+   "report": "Purchase Order",
+   "names": [
+    "WKT-PO-1"
+   ]
+  },
+  {
+   "name": "sales-invoice-missing-image",
+   "report": "Sales Invoice",
+   "names": [
+    "WKT-SINV-5"
+   ]
+  }
+ ],
+ "setup_notes": [
+  {
+   "frappe": "16.62.0",
+   "erpnext": "16.61.0",
+   "pdf_generator": "wkhtmltopdf",
+   "letter_head": "WKT Letter Head"
+  }
+ ],
+ "sides": {
+  "trixie-wkhtmltopdf": {
+   "system": "trixie",
+   "program": "wkhtmltopdf",
+   "says": "wkhtmltopdf 0.12.6.1 (with patched qt)\nexit status 0",
+   "application_check": {
+    "route": "frappe.utils.pdf.is_wkhtmltopdf_valid",
+    "status": 200,
+    "answer": true
+   },
+   "application_view": null,
+   "cases": 8,
+   "printed": 8,
+   "route_seconds": {
+    "total": 10.42,
+    "median": 0.895,
+    "count": 8
+   },
+   "program_seconds": {
+    "total": 7.7,
+    "median": 0.746,
+    "count": 8
+   },
+   "exit_statuses": {
+    "0": 10
+   },
+   "per_case": {
+    "sales-invoice-1-page": {
+     "printed": true,
+     "status": 200,
+     "seconds": 2.47,
+     "pages": 1,
+     "error": null,
+     "error_name": null,
+     "calls": 1,
+     "program_seconds": 1.022,
+     "exit_statuses": [
+      0
+     ]
+    },
+    "sales-invoice-long": {
+     "printed": true,
+     "status": 200,
+     "seconds": 1.27,
+     "pages": 4,
+     "error": null,
+     "error_name": null,
+     "calls": 1,
+     "program_seconds": 0.824,
+     "exit_statuses": [
+      0
+     ]
+    },
+    "sales-invoices-3-at-once": {
+     "printed": true,
+     "status": 200,
+     "seconds": 2.36,
+     "pages": 3,
+     "error": null,
+     "error_name": null,
+     "calls": 3,
+     "program_seconds": 2.143,
+     "exit_statuses": [
+      0
+     ]
+    },
+    "quotation": {
+     "printed": true,
+     "status": 200,
+     "seconds": 0.86,
+     "pages": 2,
+     "error": null,
+     "error_name": null,
+     "calls": 1,
+     "program_seconds": 0.741,
+     "exit_statuses": [
+      0
+     ]
+    },
+    "sales-order": {
+     "printed": true,
+     "status": 200,
+     "seconds": 0.91,
+     "pages": 2,
+     "error": null,
+     "error_name": null,
+     "calls": 1,
+     "program_seconds": 0.742,
+     "exit_statuses": [
+      0
+     ]
+    },
+    "delivery-note": {
+     "printed": true,
+     "status": 200,
+     "seconds": 0.84,
+     "pages": 2,
+     "error": null,
+     "error_name": null,
+     "calls": 1,
+     "program_seconds": 0.74,
+     "exit_statuses": [
+      0
+     ]
+    },
+    "purchase-order": {
+     "printed": true,
+     "status": 200,
+     "seconds": 0.88,
+     "pages": 2,
+     "error": null,
+     "error_name": null,
+     "calls": 1,
+     "program_seconds": 0.74,
+     "exit_statuses": [
+      0
+     ]
+    },
+    "sales-invoice-missing-image": {
+     "printed": true,
+     "status": 200,
+     "seconds": 0.83,
+     "pages": 1,
+     "error": null,
+     "error_name": null,
+     "calls": 1,
+     "program_seconds": 0.749,
+     "exit_statuses": [
+      0
+     ]
+    }
+   }
+  },
+  "trixie-marqius": {
+   "system": "trixie",
+   "program": "marqius",
+   "says": "wkhtmltopdf 0.12.6 (with patched qt) (compatible; marqius-wkhtmltopdf 0.12.19)\nexit status 0",
+   "application_check": {
+    "route": "frappe.utils.pdf.is_wkhtmltopdf_valid",
+    "status": 200,
+    "answer": true
+   },
+   "application_view": null,
+   "cases": 8,
+   "printed": 8,
+   "route_seconds": {
+    "total": 3.95,
+    "median": 0.28,
+    "count": 8
+   },
+   "program_seconds": {
+    "total": 1.23,
+    "median": 0.127,
+    "count": 8
+   },
+   "exit_statuses": {
+    "0": 10
+   },
+   "per_case": {
+    "sales-invoice-1-page": {
+     "printed": true,
+     "status": 200,
+     "seconds": 1.53,
+     "pages": 1,
+     "error": null,
+     "error_name": null,
+     "calls": 1,
+     "program_seconds": 0.114,
+     "exit_statuses": [
+      0
+     ]
+    },
+    "sales-invoice-long": {
+     "printed": true,
+     "status": 200,
+     "seconds": 0.65,
+     "pages": 4,
+     "error": null,
+     "error_name": null,
+     "calls": 1,
+     "program_seconds": 0.163,
+     "exit_statuses": [
+      0
+     ]
+    },
+    "sales-invoices-3-at-once": {
+     "printed": true,
+     "status": 200,
+     "seconds": 0.52,
+     "pages": 3,
+     "error": null,
+     "error_name": null,
+     "calls": 3,
+     "program_seconds": 0.319,
+     "exit_statuses": [
+      0
+     ]
+    },
+    "quotation": {
+     "printed": true,
+     "status": 200,
+     "seconds": 0.24,
+     "pages": 2,
+     "error": null,
+     "error_name": null,
+     "calls": 1,
+     "program_seconds": 0.12,
+     "exit_statuses": [
+      0
+     ]
+    },
+    "sales-order": {
+     "printed": true,
+     "status": 200,
+     "seconds": 0.28,
+     "pages": 2,
+     "error": null,
+     "error_name": null,
+     "calls": 1,
+     "program_seconds": 0.121,
+     "exit_statuses": [
+      0
+     ]
+    },
+    "delivery-note": {
+     "printed": true,
+     "status": 200,
+     "seconds": 0.22,
+     "pages": 2,
+     "error": null,
+     "error_name": null,
+     "calls": 1,
+     "program_seconds": 0.123,
+     "exit_statuses": [
+      0
+     ]
+    },
+    "purchase-order": {
+     "printed": true,
+     "status": 200,
+     "seconds": 0.28,
+     "pages": 2,
+     "error": null,
+     "error_name": null,
+     "calls": 1,
+     "program_seconds": 0.13,
+     "exit_statuses": [
+      0
+     ]
+    },
+    "sales-invoice-missing-image": {
+     "printed": true,
+     "status": 200,
+     "seconds": 0.23,
+     "pages": 1,
+     "error": null,
+     "error_name": null,
+     "calls": 1,
+     "program_seconds": 0.143,
+     "exit_statuses": [
+      0
+     ]
+    }
+   }
+  }
+ },
+ "compare": {
+  "trixie-marqius": {
+   "verdict": "REVIEW: nothing blocking; 1 document to look at",
+   "compare_said": "NO-GO: 1 document with blocking differences",
+   "blocking": 0,
+   "review": 1,
+   "pictures_rechecked": 0,
+   "pairs": {
+    "delivery-note": {
+     "level": "review",
+     "compare_level": "blocking",
+     "compare_verdict": "content differs",
+     "pages": [
+      2,
+      2
+     ],
+     "reasons": [
+      "\"Amount Eligible\" stands elsewhere: the same words, broken across lines differently"
+     ],
+     "pictures": null
+    },
+    "purchase-order": {
+     "level": "cosmetic",
+     "compare_level": "cosmetic",
+     "compare_verdict": "appearance only",
+     "pages": [
+      2,
+      2
+     ],
+     "reasons": [
+      "the line \"Total Quantity:\": the words stand up to 1.5 pt from where they stood along the line",
+      "the line \"$ 1,048.50\" moved 1.3 pt to the right",
+      "the line \"Grand Total:\" stood on page 1 and now stands on page 2",
+      "the line \"Rounded Total:\" stood on page 1 and now stands on page 2"
+     ],
+     "pictures": null
+    },
+    "quotation": {
+     "level": "cosmetic",
+     "compare_level": "cosmetic",
+     "compare_verdict": "appearance only",
+     "pages": [
+      2,
+      2
+     ],
+     "reasons": [
+      "the line \"Valid Till:\": the words stand up to 1 pt from where they stood along the line",
+      "rules, frames or tints differ on page 1: 7 places only in the old, 14 only in the new",
+      "9 lines from \"8 WKT-09 Storage Box, model 09,\" moved 27 pt up",
+      "the line \"Total Quantity:\" moved 27 pt up"
+     ],
+     "pictures": null
+    },
+    "sales-invoice-1-page": {
+     "level": "cosmetic",
+     "compare_level": "cosmetic",
+     "compare_verdict": "appearance only",
+     "pages": [
+      1,
+      1
+     ],
+     "reasons": [
+      "page 1 lacks rules, frames or tints in 1 place where the old page has them",
+      "the line \"Payment Due Date:\": the words stand up to 1 pt from where they stood along the line",
+      "the line \"Total Quantity:\": the words stand up to 1.5 pt from where they stood along the line",
+      "the line \"$ 276.00\" moved 1.6 pt to the right"
+     ],
+     "pictures": null
+    },
+    "sales-invoice-long": {
+     "level": "cosmetic",
+     "compare_level": "cosmetic",
+     "compare_verdict": "appearance only",
+     "pages": [
+      4,
+      4
+     ],
+     "reasons": [
+      "page 1 lacks rules, frames or tints in 1 place where the old page has them",
+      "the line \"Payment Due Date:\": the words stand up to 1 pt from where they stood along the line",
+      "the line \"Northwind Traders \u00b7 Registered in Illinois\": the words stand up to 1.5 pt from where they stood along the line",
+      "rules, frames or tints differ on page 2: 53 places only in the old, 60 only in the new"
+     ],
+     "pictures": null
+    },
+    "sales-invoice-missing-image": {
+     "level": "cosmetic",
+     "compare_level": "cosmetic",
+     "compare_verdict": "appearance only",
+     "pages": [
+      1,
+      1
+     ],
+     "reasons": [
+      "page 1 lacks rules, frames or tints in 2 places where the old page has them",
+      "the line \"Payment Due Date:\": the words stand up to 1 pt from where they stood along the line",
+      "the line \"Total Quantity:\": the words stand up to 1.5 pt from where they stood along the line",
+      "the line \"$ 276.00\" moved 1.6 pt to the right"
+     ],
+     "pictures": null
+    },
+    "sales-invoices-3-at-once": {
+     "level": "cosmetic",
+     "compare_level": "cosmetic",
+     "compare_verdict": "appearance only",
+     "pages": [
+      3,
+      3
+     ],
+     "reasons": [
+      "page 1 lacks rules, frames or tints in 1 place where the old page has them",
+      "the line \"Payment Due Date:\": the words stand up to 1 pt from where they stood along the line",
+      "the line \"Total Quantity:\": the words stand up to 1.5 pt from where they stood along the line",
+      "the line \"$ 276.00\" moved 1.6 pt to the right"
+     ],
+     "pictures": null
+    },
+    "sales-order": {
+     "level": "cosmetic",
+     "compare_level": "cosmetic",
+     "compare_verdict": "appearance only",
+     "pages": [
+      2,
+      2
+     ],
+     "reasons": [
+      "the line \"Total Quantity:\": the words stand up to 1.5 pt from where they stood along the line",
+      "the line \"$ 1,048.50\" moved 1.3 pt to the right",
+      "the line \"Grand Total:\" stood on page 1 and now stands on page 2",
+      "the line \"$ 1,048.50\" stood on page 1 and now stands on page 2"
+     ],
+     "pictures": null
+    }
+   }
+  }
+ },
+ "run_url": "https://github.com/marqiushq/wkhtmltopdf-odoo-erpnext/actions/runs/46806994230"
+}
