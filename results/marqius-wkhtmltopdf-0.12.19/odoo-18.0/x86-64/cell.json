@@ -1,11 +1,11 @@
 {
  "app": "odoo",
  "series": "18.0",
- "release": "18.0.20261124",
- "image": "odoo@sha256:364b17dfcf0019c9e5c7e1754a56b36c748f2907b38bc2209ce0d3d88e371c35",
+ "release": "18.0.20261203",
+ "image": "odoo@sha256:580af0e1c1d7bd791bb085400faaf1d56be091ea91a8d0706fb73b5fa876c174",
  "arch": "x86-64",
- "started": "2026-12-02T04:06:12Z",
- "ended": "2026-12-02T04:08:48Z",
+ "started": "2026-12-07T07:44:46Z",
+ "ended": "2026-12-07T07:48:27Z",
  "reference": "ubuntu24-wkhtmltopdf",
  "programs": {
   "wkhtmltopdf": {
@@ -155,13 +155,13 @@
    "cases": 13,
    "printed": 13,
    "route_seconds": {
-    "total": 49.83,
-    "median": 4.2,
+    "total": 52.14,
+    "median": 4.37,
     "count": 13
    },
    "program_seconds": {
-    "total": 48.77,
-    "median": 4.147,
+    "total": 50.18,
+    "median": 4.227,
     "count": 13
    },
    "exit_statuses": {
@@ -172,12 +172,12 @@
     "invoice-1-page": {
      "printed": true,
      "status": 200,
-     "seconds": 5.01,
+     "seconds": 5.6,
      "pages": 1,
      "error": null,
      "error_name": null,
      "calls": 1,
-     "program_seconds": 4.789,
+     "program_seconds": 5.281,
      "exit_statuses": [
       0
      ]
@@ -185,12 +185,12 @@
     "invoice-3-pages": {
      "printed": true,
      "status": 200,
-     "seconds": 4.35,
+     "seconds": 4.48,
      "pages": 4,
      "error": null,
      "error_name": null,
      "calls": 1,
-     "program_seconds": 4.207,
+     "program_seconds": 4.28,
      "exit_statuses": [
       0
      ]
@@ -198,12 +198,12 @@
     "invoices-3-at-once": {
      "printed": true,
      "status": 200,
-     "seconds": 4.34,
+     "seconds": 4.47,
      "pages": 5,
      "error": null,
      "error_name": null,
      "calls": 1,
-     "program_seconds": 4.269,
+     "program_seconds": 4.365,
      "exit_statuses": [
       0
      ]
@@ -211,73 +211,8 @@
     "invoices-2-companies": {
      "printed": true,
      "status": 200,
-     "seconds": 4.2,
-     "pages": 2,
-     "error": null,
-     "error_name": null,
-     "calls": 1,
-     "program_seconds": 4.147,
-     "exit_statuses": [
-      0
-     ]
-    },
-    "quotation": {
-     "printed": true,
-     "status": 200,
-     "seconds": 4.2,
-     "pages": 1,
-     "error": null,
-     "error_name": null,
-     "calls": 1,
-     "program_seconds": 4.1,
-     "exit_statuses": [
-      0
-     ]
-    },
-    "quotation-long": {
-     "printed": true,
-     "status": 200,
      "seconds": 4.26,
-     "pages": 4,
-     "error": null,
-     "error_name": null,
-     "calls": 1,
-     "program_seconds": 4.205,
-     "exit_statuses": [
-      0
-     ]
-    },
-    "quotations-3-at-once": {
-     "printed": true,
-     "status": 200,
-     "seconds": 4.25,
-     "pages": 3,
-     "error": null,
-     "error_name": null,
-     "calls": 1,
-     "program_seconds": 4.198,
-     "exit_statuses": [
-      0
-     ]
-    },
-    "delivery-slip": {
-     "printed": true,
-     "status": 200,
-     "seconds": 4.18,
-     "pages": 1,
-     "error": null,
-     "error_name": null,
-     "calls": 1,
-     "program_seconds": 4.1,
-     "exit_statuses": [
-      0
-     ]
-    },
-    "delivery-slips-3-at-once": {
-     "printed": true,
-     "status": 200,
-     "seconds": 4.25,
-     "pages": 3,
+     "pages": 2,
      "error": null,
      "error_name": null,
      "calls": 1,
@@ -286,15 +221,80 @@
       0
      ]
     },
-    "picking-operations": {
+    "quotation": {
      "printed": true,
      "status": 200,
-     "seconds": 4.2,
+     "seconds": 4.27,
      "pages": 1,
      "error": null,
      "error_name": null,
      "calls": 1,
-     "program_seconds": 4.102,
+     "program_seconds": 4.13,
+     "exit_statuses": [
+      0
+     ]
+    },
+    "quotation-long": {
+     "printed": true,
+     "status": 200,
+     "seconds": 4.37,
+     "pages": 4,
+     "error": null,
+     "error_name": null,
+     "calls": 1,
+     "program_seconds": 4.28,
+     "exit_statuses": [
+      0
+     ]
+    },
+    "quotations-3-at-once": {
+     "printed": true,
+     "status": 200,
+     "seconds": 4.38,
+     "pages": 3,
+     "error": null,
+     "error_name": null,
+     "calls": 1,
+     "program_seconds": 4.281,
+     "exit_statuses": [
+      0
+     ]
+    },
+    "delivery-slip": {
+     "printed": true,
+     "status": 200,
+     "seconds": 4.41,
+     "pages": 1,
+     "error": null,
+     "error_name": null,
+     "calls": 1,
+     "program_seconds": 4.227,
+     "exit_statuses": [
+      0
+     ]
+    },
+    "delivery-slips-3-at-once": {
+     "printed": true,
+     "status": 200,
+     "seconds": 4.78,
+     "pages": 3,
+     "error": null,
+     "error_name": null,
+     "calls": 1,
+     "program_seconds": 4.46,
+     "exit_statuses": [
+      0
+     ]
+    },
+    "picking-operations": {
+     "printed": true,
+     "status": 200,
+     "seconds": 4.27,
+     "pages": 1,
+     "error": null,
+     "error_name": null,
+     "calls": 1,
+     "program_seconds": 4.132,
      "exit_statuses": [
       0
      ]
@@ -302,12 +302,12 @@
     "invoice-missing-image": {
      "printed": true,
      "status": 200,
-     "seconds": 2.24,
+     "seconds": 2.36,
      "pages": 1,
      "error": null,
      "error_name": null,
      "calls": 1,
-     "program_seconds": 2.199,
+     "program_seconds": 2.187,
      "exit_statuses": [
       1
      ]
@@ -315,12 +315,12 @@
     "invoices-missing-image-2-at-once": {
      "printed": true,
      "status": 200,
-     "seconds": 2.2,
+     "seconds": 2.29,
      "pages": 2,
      "error": null,
      "error_name": null,
      "calls": 1,
-     "program_seconds": 2.15,
+     "program_seconds": 2.219,
      "exit_statuses": [
       1
      ]
@@ -328,12 +328,12 @@
     "invoice-missing-png-only": {
      "printed": true,
      "status": 200,
-     "seconds": 2.15,
+     "seconds": 2.2,
      "pages": 1,
      "error": null,
      "error_name": null,
      "calls": 1,
-     "program_seconds": 2.112,
+     "program_seconds": 2.147,
      "exit_statuses": [
       0
      ]
@@ -355,13 +355,13 @@
    "cases": 13,
    "printed": 13,
    "route_seconds": {
-    "total": 3.85,
-    "median": 0.23,
+    "total": 5.71,
+    "median": 0.33,
     "count": 13
    },
    "program_seconds": {
-    "total": 2.83,
-    "median": 0.171,
+    "total": 4.21,
+    "median": 0.255,
     "count": 13
    },
    "exit_statuses": {
@@ -372,12 +372,12 @@
     "invoice-1-page": {
      "printed": true,
      "status": 200,
-     "seconds": 0.99,
+     "seconds": 1.57,
      "pages": 1,
      "error": null,
      "error_name": null,
      "calls": 1,
-     "program_seconds": 0.799,
+     "program_seconds": 1.256,
      "exit_statuses": [
       0
      ]
@@ -385,12 +385,12 @@
     "invoice-3-pages": {
      "printed": true,
      "status": 200,
-     "seconds": 0.29,
+     "seconds": 0.42,
      "pages": 4,
      "error": null,
      "error_name": null,
      "calls": 1,
-     "program_seconds": 0.153,
+     "program_seconds": 0.222,
      "exit_statuses": [
       0
      ]
@@ -398,12 +398,12 @@
     "invoices-3-at-once": {
      "printed": true,
      "status": 200,
-     "seconds": 0.39,
+     "seconds": 0.56,
      "pages": 5,
      "error": null,
      "error_name": null,
      "calls": 1,
-     "program_seconds": 0.312,
+     "program_seconds": 0.451,
      "exit_statuses": [
       0
      ]
@@ -411,12 +411,12 @@
     "invoices-2-companies": {
      "printed": true,
      "status": 200,
-     "seconds": 0.22,
+     "seconds": 0.32,
      "pages": 2,
      "error": null,
      "error_name": null,
      "calls": 1,
-     "program_seconds": 0.171,
+     "program_seconds": 0.255,
      "exit_statuses": [
       0
      ]
@@ -424,12 +424,12 @@
     "quotation": {
      "printed": true,
      "status": 200,
-     "seconds": 0.19,
+     "seconds": 0.27,
      "pages": 1,
      "error": null,
      "error_name": null,
      "calls": 1,
-     "program_seconds": 0.097,
+     "program_seconds": 0.132,
      "exit_statuses": [
       0
      ]
@@ -437,12 +437,12 @@
     "quotation-long": {
      "printed": true,
      "status": 200,
-     "seconds": 0.21,
+     "seconds": 0.31,
      "pages": 4,
      "error": null,
      "error_name": null,
      "calls": 1,
-     "program_seconds": 0.151,
+     "program_seconds": 0.226,
      "exit_statuses": [
       0
      ]
@@ -450,12 +450,12 @@
     "quotations-3-at-once": {
      "printed": true,
      "status": 200,
-     "seconds": 0.3,
+     "seconds": 0.44,
      "pages": 3,
      "error": null,
      "error_name": null,
      "calls": 1,
-     "program_seconds": 0.24,
+     "program_seconds": 0.354,
      "exit_statuses": [
       0
      ]
@@ -463,12 +463,12 @@
     "delivery-slip": {
      "printed": true,
      "status": 200,
-     "seconds": 0.17,
+     "seconds": 0.24,
      "pages": 1,
      "error": null,
      "error_name": null,
      "calls": 1,
-     "program_seconds": 0.095,
+     "program_seconds": 0.132,
      "exit_statuses": [
       0
      ]
@@ -476,12 +476,12 @@
     "delivery-slips-3-at-once": {
      "printed": true,
      "status": 200,
-     "seconds": 0.3,
+     "seconds": 0.44,
      "pages": 3,
      "error": null,
      "error_name": null,
      "calls": 1,
-     "program_seconds": 0.242,
+     "program_seconds": 0.357,
      "exit_statuses": [
       0
      ]
@@ -489,12 +489,12 @@
     "picking-operations": {
      "printed": true,
      "status": 200,
-     "seconds": 0.19,
+     "seconds": 0.27,
      "pages": 1,
      "error": null,
      "error_name": null,
      "calls": 1,
-     "program_seconds": 0.096,
+     "program_seconds": 0.129,
      "exit_statuses": [
       0
      ]
@@ -502,12 +502,12 @@
     "invoice-missing-image": {
      "printed": true,
      "status": 200,
-     "seconds": 0.23,
+     "seconds": 0.35,
      "pages": 1,
      "error": null,
      "error_name": null,
      "calls": 1,
-     "program_seconds": 0.195,
+     "program_seconds": 0.297,
      "exit_statuses": [
       1
      ]
@@ -515,12 +515,12 @@
     "invoices-missing-image-2-at-once": {
      "printed": true,
      "status": 200,
-     "seconds": 0.23,
+     "seconds": 0.33,
      "pages": 2,
      "error": null,
      "error_name": null,
      "calls": 1,
-     "program_seconds": 0.181,
+     "program_seconds": 0.258,
      "exit_statuses": [
       1
      ]
@@ -528,12 +528,12 @@
     "invoice-missing-png-only": {
      "printed": true,
      "status": 200,
-     "seconds": 0.14,
+     "seconds": 0.19,
      "pages": 1,
      "error": null,
      "error_name": null,
      "calls": 1,
-     "program_seconds": 0.1,
+     "program_seconds": 0.14,
      "exit_statuses": [
       0
      ]
@@ -555,13 +555,13 @@
    "cases": 13,
    "printed": 13,
    "route_seconds": {
-    "total": 3.98,
-    "median": 0.22,
+    "total": 5.57,
+    "median": 0.33,
     "count": 13
    },
    "program_seconds": {
-    "total": 2.89,
-    "median": 0.172,
+    "total": 4.17,
+    "median": 0.249,
     "count": 13
    },
    "exit_statuses": {
@@ -572,12 +572,12 @@
     "invoice-1-page": {
      "printed": true,
      "status": 200,
-     "seconds": 0.91,
+     "seconds": 1.51,
      "pages": 1,
      "error": null,
      "error_name": null,
      "calls": 1,
-     "program_seconds": 0.71,
+     "program_seconds": 1.193,
      "exit_statuses": [
       0
      ]
@@ -585,12 +585,12 @@
     "invoice-3-pages": {
      "printed": true,
      "status": 200,
-     "seconds": 0.48,
+     "seconds": 0.34,
      "pages": 4,
      "error": null,
      "error_name": null,
      "calls": 1,
-     "program_seconds": 0.265,
+     "program_seconds": 0.249,
      "exit_statuses": [
       0
      ]
@@ -598,12 +598,12 @@
     "invoices-3-at-once": {
      "printed": true,
      "status": 200,
-     "seconds": 0.4,
+     "seconds": 0.58,
      "pages": 5,
      "error": null,
      "error_name": null,
      "calls": 1,
-     "program_seconds": 0.324,
+     "program_seconds": 0.469,
      "exit_statuses": [
       0
      ]
@@ -611,12 +611,12 @@
     "invoices-2-companies": {
      "printed": true,
      "status": 200,
-     "seconds": 0.22,
+     "seconds": 0.32,
      "pages": 2,
      "error": null,
      "error_name": null,
      "calls": 1,
-     "program_seconds": 0.172,
+     "program_seconds": 0.245,
      "exit_statuses": [
       0
      ]
@@ -624,12 +624,12 @@
     "quotation": {
      "printed": true,
      "status": 200,
-     "seconds": 0.19,
+     "seconds": 0.27,
      "pages": 1,
      "error": null,
      "error_name": null,
      "calls": 1,
-     "program_seconds": 0.094,
+     "program_seconds": 0.133,
      "exit_statuses": [
       0
      ]
@@ -637,12 +637,12 @@
     "quotation-long": {
      "printed": true,
      "status": 200,
-     "seconds": 0.21,
+     "seconds": 0.3,
      "pages": 4,
      "error": null,
      "error_name": null,
      "calls": 1,
-     "program_seconds": 0.153,
+     "program_seconds": 0.216,
      "exit_statuses": [
       0
      ]
@@ -650,12 +650,12 @@
     "quotations-3-at-once": {
      "printed": true,
      "status": 200,
-     "seconds": 0.3,
+     "seconds": 0.44,
      "pages": 3,
      "error": null,
      "error_name": null,
      "calls": 1,
-     "program_seconds": 0.242,
+     "program_seconds": 0.354,
      "exit_statuses": [
       0
      ]
@@ -663,12 +663,12 @@
     "delivery-slip": {
      "printed": true,
      "status": 200,
-     "seconds": 0.17,
+     "seconds": 0.24,
      "pages": 1,
      "error": null,
      "error_name": null,
      "calls": 1,
-     "program_seconds": 0.095,
+     "program_seconds": 0.133,
      "exit_statuses": [
       0
      ]
@@ -676,12 +676,12 @@
     "delivery-slips-3-at-once": {
      "printed": true,
      "status": 200,
-     "seconds": 0.3,
+     "seconds": 0.43,
      "pages": 3,
      "error": null,
      "error_name": null,
      "calls": 1,
-     "program_seconds": 0.242,
+     "program_seconds": 0.344,
      "exit_statuses": [
       0
      ]
@@ -689,12 +689,12 @@
     "picking-operations": {
      "printed": true,
      "status": 200,
-     "seconds": 0.18,
+     "seconds": 0.27,
      "pages": 1,
      "error": null,
      "error_name": null,
      "calls": 1,
-     "program_seconds": 0.094,
+     "program_seconds": 0.132,
      "exit_statuses": [
       0
      ]
@@ -702,12 +702,12 @@
     "invoice-missing-image": {
      "printed": true,
      "status": 200,
-     "seconds": 0.17,
+     "seconds": 0.35,
      "pages": 1,
      "error": null,
      "error_name": null,
      "calls": 1,
-     "program_seconds": 0.135,
+     "program_seconds": 0.296,
      "exit_statuses": [
       1
      ]
@@ -715,12 +715,12 @@
     "invoices-missing-image-2-at-once": {
      "printed": true,
      "status": 200,
-     "seconds": 0.31,
+     "seconds": 0.33,
      "pages": 2,
      "error": null,
      "error_name": null,
      "calls": 1,
-     "program_seconds": 0.259,
+     "program_seconds": 0.262,
      "exit_statuses": [
       1
      ]
@@ -728,12 +728,12 @@
     "invoice-missing-png-only": {
      "printed": true,
      "status": 200,
-     "seconds": 0.14,
+     "seconds": 0.19,
      "pages": 1,
      "error": null,
      "error_name": null,
      "calls": 1,
-     "program_seconds": 0.102,
+     "program_seconds": 0.141,
      "exit_statuses": [
       0
      ]
@@ -1139,5 +1139,5 @@
    }
   }
  },
- "run_url": "https://github.com/marqiushq/wkhtmltopdf-odoo-erpnext/actions/runs/46806994230"
+ "run_url": "https://github.com/marqiushq/wkhtmltopdf-odoo-erpnext/actions/runs/47774198549"
 }
