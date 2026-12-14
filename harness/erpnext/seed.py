@@ -50,7 +50,9 @@ def run():
     if not frappe.is_setup_complete():
         setup_complete({
             "language": "English", "country": "United States", "timezone": "America/Chicago", "currency": "USD",
-            "full_name": "Administrator", "email": "admin@example.com",
+            # (the wizard makes a user with this address: not admin@example.com, which Frappe gives its
+            # own Administrator and, since Frappe 16 holds every address unique, refuses a second time)
+            "full_name": "Administrator", "email": "owner@northwind.example",
             "company_name": COMPANY, "company_abbr": ABBR, "chart_of_accounts": "Standard",
             "fy_start_date": "2025-01-01", "fy_end_date": "2025-12-31",
         })
